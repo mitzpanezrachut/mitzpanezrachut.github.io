@@ -1,0 +1,15 @@
+@charset "utf-8";
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans Hebrew", "Segoe UI", sans-serif; direction: rtl; color: #1a2433; margin: 0; background: #fbfcfb; line-height: 1.75; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+header.site { border-bottom: 3px solid #14532d; padding: 18px 0 12px; margin-bottom: 22px; }
+.brand { color: #14532d; font-weight: 800; font-size: 1.25rem; }
+.tagline { color: #556; font-size: 0.85rem; }
+h1 { color: #14532d; font-size: 1.6rem; line-height: 1.35; }
+h2 { color: #14532d; font-size: 1.15rem; margin-top: 1.6em; }
+a { color: #14532d; }
+.card { background: #f2f7f3; border: 1px solid #cfe0d4; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
+.btn { display: inline-block; background: #14532d; color: #fff !important; text-decoration: none; padding: 10px 22px; border-radius: 8px; font-weight: 700; margin: 6px 0; }
+.meta { color: #778; font-size: 0.8rem; }
+footer { border-top: 1px solid #cfe0d4; margin-top: 28px; padding-top: 12px; color: #778; font-size: 0.78rem; }
+ul { padding-right: 1.2em; }
